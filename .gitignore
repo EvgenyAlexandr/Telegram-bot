@@ -1,0 +1,8 @@
+/target/classes/application.properties
+/mvnw
+/mvnw.cmd
+/pom.xml
+/target/classes/pro/sky/telegrambot/TelegramBotApplication.class
+/target/test-classes/pro/sky/telegrambot/TelegramBotApplicationTests.class
+/target/classes/pro/sky/telegrambot/configuration/TelegramBotConfiguration.class
+/target/classes/pro/sky/telegrambot/listener/TelegramBotUpdatesListener.class
