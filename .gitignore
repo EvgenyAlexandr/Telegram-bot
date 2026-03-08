@@ -6,3 +6,4 @@
 /target/test-classes/pro/sky/telegrambot/TelegramBotApplicationTests.class
 /target/classes/pro/sky/telegrambot/configuration/TelegramBotConfiguration.class
 /target/classes/pro/sky/telegrambot/listener/TelegramBotUpdatesListener.class
+/.idea/vcs.xml
